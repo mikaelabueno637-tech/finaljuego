@@ -56,3 +56,6 @@ elif puntaje_jugador < puntaje_cpu:
     print(" La CPU ganó el juego")
 else:
     print(" El juego terminó en empate")
+
+# comentario
+# agregar estructura base del juego piedra  papel o tijera  
