@@ -120,3 +120,5 @@ elif puntaje_jugador < puntaje_cpu:
 
 else:
     print("\n El juego terminó en empate")
+#mica trabaja no duermas
+#hay que terminar
